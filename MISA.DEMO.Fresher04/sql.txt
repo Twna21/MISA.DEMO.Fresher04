@@ -1,0 +1,9 @@
+﻿CREATE DATABASE `misa.demo.fresher04`
+
+CREATE TABLE `employee` (
+  `employee_id` char(36) NOT NULL,
+  `employee_code` varchar(100) DEFAULT NULL,
+  `full_name` varchar(100) DEFAULT NULL,
+  `date_of_birth` date DEFAULT NULL,
+  PRIMARY KEY (`employee_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
